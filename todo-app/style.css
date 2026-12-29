@@ -1,0 +1,199 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fce8f0, #eee8ff);
+    padding: 20px;
+}
+
+.app {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px #9e83a522;
+}
+
+h1 {
+    color: #a66d91;
+    text-align: center;
+}
+
+.app > p {
+    text-align: center;
+    color: #888;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin: 30px 0 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #e5cddd;
+    border-radius: 8px;
+    outline-color: #c88eaf;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #c887a8;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a96e90;
+}
+
+.task-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #98728f;
+    font-size: 14px;
+}
+
+#taskList {
+    padding: 0;
+    list-style: none;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px;
+    margin-top: 12px;
+    background: #fff5f9;
+    border-radius: 9px;
+}
+
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.delete-btn {
+    background: #e8a1a9;
+    padding: 8px 12px;
+}
+
+@media (max-width: 450px) {
+    .app {
+        padding: 22px;
+    }
+
+    .input-area {
+        flex-direction: column;
+    }
+}
+
+/* VERSION 2.0 FEATURES */
+
+/* Progress bar */
+
+.progress-section {
+    margin: 25px 0;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #98728f;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.progress-track {
+    height: 10px;
+    background: #f2e5ed;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #d889a5, #b9a0e2);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* Filter buttons */
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0 15px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: #f8edf3;
+    color: #98728f;
+    padding: 9px 16px;
+    border: 1px solid transparent;
+}
+
+.filter-btn.active {
+    background: #c887a8;
+    color: white;
+}
+
+.filter-btn:hover {
+    background: #b9789a;
+    color: white;
+}
+
+/* Edit button */
+
+.edit-btn {
+    background: #b5a3db;
+    padding: 8px 12px;
+}
+
+.edit-btn:hover {
+    background: #9782c4;
+}
+
+/* Task list spacing */
+
+#taskList li {
+    flex-wrap: wrap;
+}
+
+#taskList li span {
+    text-align: left;
+}
+
+@media (max-width: 450px) {
+    .filter-buttons {
+        justify-content: center;
+    }
+
+    .task-info {
+        font-size: 12px;
+    }
+}

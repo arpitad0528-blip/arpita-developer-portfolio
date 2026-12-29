@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <h1>My Daily Tasks ✨</h1>
+        <p>Small steps, big achievements!</p>
+
+        <div class="input-area">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+            >
+            <button id="addButton">Add Task</button>
+        </div>
+
+        
+<div class="task-info">
+    <span id="pendingCount">Pending: 0</span>
+    <span id="completedCount">Completed: 0</span>
+</div>
+
+<!-- Progress section -->
+<div class="progress-section">
+    <div class="progress-heading">
+        <span>Daily Progress</span>
+        <span id="progressText">0%</span>
+    </div>
+
+    <div class="progress-track">
+        <div id="progressBar"></div>
+    </div>
+</div>
+
+<!-- Task filters -->
+<div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="pending">Pending</button>
+    <button class="filter-btn" data-filter="completed">Completed</button>
+</div>
+
+<ul id="taskList"></ul>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
